@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "galaxypvp",
+  "version": "${version}",
+  "name": "Galaxy PvP",
+  "description": "Right-Shift Galaxy Menu & Crystal PvP Practice Suite",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.galaxypvp.GalaxyMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
